@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "469044744936",
+    "project_id": "nira-5adae",
+    "storage_bucket": "nira-5adae.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:469044744936:android:ec59dd5e8417dd6238ef5d",
+        "android_client_info": {
+          "package_name": "com.hackbots.nira"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "469044744936-6dpc4g9vs1gg2edqegav3ukdagufq48r.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBxKtLhy8uhf1MgBdB3RKekPz8Nd8C-zT8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "469044744936-6dpc4g9vs1gg2edqegav3ukdagufq48r.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
